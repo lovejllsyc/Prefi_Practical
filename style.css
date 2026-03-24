@@ -1,0 +1,95 @@
+body {
+margin: 0;
+font-family: Arial;
+background: url('bgimg.jpg') no-repeat center/cover fixed;
+color: white;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+padding: 20px;
+background: rgba(255,255,255,0.1);
+}
+
+.logo {
+font-size: 24px;
+font-weight: bold;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 20px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+}
+
+
+.hero {
+display: flex;
+justify-content: space-between;
+padding: 50px;
+}
+
+.hero img {
+width: 250px;
+border-radius: 10px;
+}
+
+
+.products {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+}
+
+.product-card {
+background: rgba(255,255,255,0.1);
+padding: 15px;
+width: 200px;
+border-radius: 10px;
+text-align: center;
+}
+
+.product-card img {
+width: 50%;
+}
+
+.product-card h3 {
+color: #00d4ff;
+}
+
+
+.section {
+padding: 40px;
+text-align: center;
+}
+
+.faq, .review {
+max-width: 600px;
+margin: auto;
+text-align: left;
+}
+
+.footer {
+background: rgba(0,0,0,0.5);
+padding: 30px;
+margin-top: 40px;
+justify-content: center;
+}
+
+.footer-content {
+display: flex;
+justify-content: center;
+gap: 50px;
+}
+
+.footer-section h3 {
+color: #00d4ff;
+}
+
